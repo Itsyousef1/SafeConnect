@@ -1,0 +1,18 @@
+# Laravel
+/vendor
+/node_modules
+.env
+
+# React
+node_modules
+dist
+
+# Flutter
+/build
+.dart_tool
+.pub-cache
+.env
+
+# OS
+.DS_Store
+Thumbs.db

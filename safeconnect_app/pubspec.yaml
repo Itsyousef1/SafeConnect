@@ -1,0 +1,49 @@
+name: safeconnect_app
+description: "SafeConnect mobile emergency reporting system"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # HTTP API calls (Laravel backend)
+  http: ^1.6.0
+
+  # Access camera to take selfies
+  image_picker: ^1.2.0
+
+  # For saving login tokens locally
+  shared_preferences: ^2.3.2
+
+  # For maps and coordinates
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+
+  # For location permission and GPS
+  geolocator: ^14.0.2
+
+  # For device info (optional)
+  device_info_plus: ^10.1.2
+
+  # For animations and UI polishing
+  flutter_animate: ^4.5.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icons/
+    - assets/images/
+    - assets/selfies/
